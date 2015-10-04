@@ -8,6 +8,8 @@ Añadir un nuevo método a la clase Fraction:
 
 Multiplicará la fracción origen por la fracción pasada por parámetro.
 
+Crear el test correspondiente.
+
 ## Feature#02  
 
 ***
