@@ -24,8 +24,6 @@ Crear el test correspondiente.
 
 Añadir un nuevo método a la clase Fraction: 
 
-Crear el test correspondiente.
-
 **public void MultiplyAll(Fraction[] operands);**
 
 Multiplica la fracción origen por un array de fracciones pasado por parámetro.
