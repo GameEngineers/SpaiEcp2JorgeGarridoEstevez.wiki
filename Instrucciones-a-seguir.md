@@ -2,6 +2,8 @@
 
 2 - Empezar las Features siempre desde la rama develop. Recordar pasar el test.bat al finalizar la mejora antes de unirla a la rama develop.
 
-3 - No tocar la rama master, lo haré yo cuando estén todas ramas terminadas, para generar la release.
+3- Cerrar el Issue una vez terminado.
 
-4 - Mucha Suerte!!!
+4 - No tocar la rama master, lo haré yo cuando estén todas ramas terminadas, para generar la release.
+
+Mucha Suerte!!!
