@@ -28,7 +28,7 @@ Añadir un nuevo método a la clase Fraction:
 
 **public Fraction MultiplyAll(Fraction[] operands);**
 
-Multiplica la fracción origen por un array de fracciones pasado por parámetro.
+Multiplica la fracción origen por un array de fracciones pasado por parámetro y devuelve la fracción resultado.
 
 Crear el test correspondiente.
 
