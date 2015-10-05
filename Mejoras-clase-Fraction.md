@@ -26,9 +26,9 @@ Crear el test correspondiente.
 
 Añadir un nuevo método a la clase Fraction: 
 
-**public Fraction MultiplyAll(Fraction[] operands);**
+**public Fraction invert();**
 
-Multiplica la fracción origen por un array de fracciones pasado por parámetro y devuelve la fracción resultado.
+Invierte la Fracción devolviendo la Fracción invertida.
 
 Crear el test correspondiente.
 
