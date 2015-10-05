@@ -17,7 +17,7 @@ Crear el test correspondiente.
 
 Mejorar la clase User con al siguiente funcionalidad:
 
-public String upperFullName();
+**public String upperFullName();**
 
 Devuelve el Nombre completo en mayusculas.
 
