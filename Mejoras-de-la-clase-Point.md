@@ -4,7 +4,7 @@
 
 Añadir la siguiente funcionalidad a la clase Point:
 
-public void ModifyPoint(int x, int y);
+**public void ModifyPoint(int x, int y);**
 
 Permite modificar las coordenadas de un punto.
 
