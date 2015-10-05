@@ -4,9 +4,9 @@
 
 Añadir un nuevo método a la clase Fraction:
 
-**public void multiply(Fraction operand);**
+**public Fraction multiply(Fraction operand);**
 
-Multiplicará la fracción origen por la fracción pasada por parámetro.
+Multiplicará la fracción origen por la fracción pasada por parámetro y devuelve la fracción resultado.
 
 Crear el test correspondiente.
 
@@ -16,9 +16,9 @@ Crear el test correspondiente.
 
 Añadir un nuevo método a la clase Fraction:
 
-**public void divide(Fraction operand);**
+**public Fraction divide(Fraction operand);**
 
-Divide la fracción origen por la fracción operando.
+Divide la fracción origen por la fracción operando y devuelve la Fracción resultado.
 
 Crear el test correspondiente.
 
@@ -26,7 +26,7 @@ Crear el test correspondiente.
 
 Añadir un nuevo método a la clase Fraction: 
 
-**public void MultiplyAll(Fraction[] operands);**
+**public Fraction MultiplyAll(Fraction[] operands);**
 
 Multiplica la fracción origen por un array de fracciones pasado por parámetro.
 
