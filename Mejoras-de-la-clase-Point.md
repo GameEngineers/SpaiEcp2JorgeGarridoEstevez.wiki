@@ -14,8 +14,8 @@ Añadir y/o modificar los test correspondientes.
 
 Añadir la siguiente funcionalidad a la clase Point:
 
-**public void sum(Point operand);**
+**public Point sum(Point operand);**
 
-Suma la coordenada pasada por parámetro a la coordenada origen.
+Suma a la coordenada, a la coordenada pasada por parametro y devuelve la coordenada resultante.
 
 Añadir los tests necesarios.
