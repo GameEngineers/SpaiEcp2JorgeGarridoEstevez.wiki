@@ -4,7 +4,7 @@
 
 Añadir la siguiente funcionalidad a la clase Point:
 
-limitar las coordenadas X e Y al intervalo abierto [-100,100].
+limitar las coordenadas X e Y al intervalo abierto [-100,100]. Se debe modificar la implementación de la clase en consecuencia.
 
 Añadir y/o modificar los test correspondientes.
 
